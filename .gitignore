@@ -1,0 +1,26 @@
+# Binaries
+src/viewer
+src/ai_agent
+src/nimtrace_cli
+tests/test_all
+tests/test_ai_bug
+tests/test_values
+tests/test_trace
+
+# Temporary files
+/tmp/nimtrace-*
+trace.json
+trace_bug.json
+test_trace.json
+test_ai.json
+ollama_prompt.txt
+
+# Nim cache
+nimcache/
+*.pcm
+*.o
+*.a
+*.so
+*.dylib
+*.dll
+*.exe
